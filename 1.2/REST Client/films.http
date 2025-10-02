@@ -2,6 +2,3 @@
 
 ### Read all users
 GET {{baseUrl}}/films
-
-### LA 
-POST {{baseUrl}}/films

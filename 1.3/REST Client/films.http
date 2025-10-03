@@ -1,0 +1,24 @@
+@baseUrl = http://localhost:3000
+
+### Read all users
+GET {{baseUrl}}/films
+
+### Create one film
+POST {{baseUrl}}/films
+Content-Type: application/json
+
+{
+    "title": "Inception",
+    "director": "Christopher Nolan",
+    "duration": "ka",
+    "budget": 160000000,
+    "description": "A mind-bending heist within dreams.",
+    "imageUrl" : "https://localhost:3000/caca"
+}
+
+### Get with whatever id ('Replace /2')
+GET {{baseUrl}}/films/2
+
+### Get with whatever minimum-duration value ('Replace 150')
+GET {{baseUrl}}/films?minimum-duration=150
+
